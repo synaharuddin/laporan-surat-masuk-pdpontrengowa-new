@@ -1,0 +1,16 @@
+{
+  "name": "laporan-surat-masuk",
+  "version": "1.0.1",
+  "description": "A simple cross-platform web app (Node.js + Express + SQLite) for Laporan Surat Masuk.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node init_db.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mime-types": "^3.0.1",
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}

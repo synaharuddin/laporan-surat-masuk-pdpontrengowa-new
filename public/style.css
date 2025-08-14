@@ -1,0 +1,12 @@
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#222}
+.header{display:flex;align-items:center;gap:16px;padding:12px;background:#eaf6ed;border-bottom:4px solid #0b8a3e}
+.logo{width:56px;height:56px}
+.title h1{margin:0;font-size:18px;color:#0b8a3e}
+.container{padding:16px;max-width:980px;margin:0 auto}
+.card{background:#fff;padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06);margin-bottom:12px}
+label{display:block;margin:8px 0}
+input[type=text],input[type=date],input[type=file]{width:100%;padding:8px;border:1px solid #ddd;border-radius:4px}
+.actions{margin-top:8px}
+button{background:#0b8a3e;color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
